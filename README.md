@@ -1,16 +1,57 @@
-## Hi there 👋
+# Hi, I'm Mehreen Nisar 👋
 
-<!--
-**Mehreen-ai-driod/Mehreen-ai-driod** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## AI Automation Specialist
 
-Here are some ideas to get you started:
+I help businesses automate repetitive work using AI, n8n and intelligent agents.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 What I Do
+
+- AI Workflow Automation
+- n8n Automations
+- AI Agents
+- RAG Chatbots
+- OpenAI Integrations
+- LangChain Solutions
+
+---
+
+## 🛠 Tech Stack
+
+- n8n
+- OpenAI
+- LangChain
+- Python
+- APIs
+- Google Sheets
+- Gmail
+- Slack
+- Notion
+
+---
+
+## Industries I Help
+
+- SaaS
+- Marketing Agencies
+- E-commerce
+- Real Estate
+- Coaches
+- Small Businesses
+
+---
+
+## Currently Working On
+
+Building AI Agents that automate customer support, lead generation and business workflows.
+
+---
+
+## Contact
+
+💼 LinkedIn (Coming Soon)
+
+🌐 Portfolio (Coming Soon)
+
+📧 Available for Freelance Projects
